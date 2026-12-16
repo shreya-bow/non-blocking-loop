@@ -23,7 +23,3 @@ cannot run together. Here `loop()` runs constantly and uses `millis()`
 I add the period to the last-run time (`lastLed += LED_EVERY`) instead
 of setting it to the current time, so timing stays accurate and does
 not drift.
-
-# Screenshots
-Before (delay): screenshots/before.png
-After (non-blocking): screenshots/after.png
